@@ -3,8 +3,7 @@
 Welcome to our wiki! This site is under development.
 
 # Setup
-[Docker Image](Docker Image)
-[Docker Image]( Docker Image )
+[Docker Image](https://github.com/unibas-gravis/jepi/wiki/Docker-Image)
 
 [IDE Setup]( IDE Setup )
 
